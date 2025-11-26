@@ -11,3 +11,9 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+/* Prevent horizontal scrolling caused by elements that extend past viewport */
+html, body, #root {
+  max-width: 100%;
+  overflow-x: hidden;
+}
